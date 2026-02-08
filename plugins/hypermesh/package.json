@@ -1,0 +1,10 @@
+{
+  "name": "hypermesh",
+  "displayName": "HyperMesh",
+  "version": "1.0.0",
+  "main": "index.js",
+  "icon": "hypermesh.png",
+  "env": { "required": ["HYPERMESH_INSTALL_PATH"], "default": {} },
+  "type": "simulation-tool",
+  "status": "enabled"
+}

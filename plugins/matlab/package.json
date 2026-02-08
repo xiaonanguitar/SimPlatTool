@@ -1,0 +1,10 @@
+{
+  "name": "matlab",
+  "displayName": "MATLAB",
+  "version": "1.0.0",
+  "main": "index.js",
+  "icon": "matlab.png",
+  "env": { "required": ["MATLAB_INSTALL_PATH"], "default": {} },
+  "type": "simulation-tool",
+  "status": "enabled"
+}
